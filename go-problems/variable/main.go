@@ -20,7 +20,8 @@ func main() {
 	var id = 2345677;
 	var name = "anjali deore"
 	var age = 22
-	fmt.Printf("my id is %d and my name is %s and my age is %d",id,name,age)
+	fmt.Printf("my id is %v and my name is %v and my age is %v\n",id,name,age) // %v is simpler placeholder 
+
 
 
 
